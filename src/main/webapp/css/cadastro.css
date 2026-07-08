@@ -1,0 +1,162 @@
+body {
+    position: relative;
+    background: radial-gradient(circle at 8% 0%, rgba(50, 130, 184, 0.10), transparent 40%),
+                radial-gradient(circle at 95% 15%, rgba(20, 168, 135, 0.08), transparent 45%),
+                linear-gradient(180deg, #eef2f8 0%, #e6ecf4 100%);
+    color: var(--gray-dark);
+    min-height: 100vh;
+    padding-bottom: 30px;
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, var(--white), var(--surface-alt));
+    padding: 20px 32px;
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 28px;
+}
+
+#tituloCadastro {
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--primary-900);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 6px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 9px 18px;
+    border-radius: var(--radius-pill);
+    transition: var(--transition-fast);
+}
+
+nav a:hover {
+    background-color: var(--primary-100);
+    color: var(--primary-900);
+}
+
+#main {
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.container {
+    position: relative;
+    background-color: var(--white);
+    padding: 38px 36px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-md);
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    gap: 36px;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-medium), var(--success));
+}
+
+.dadosPessoais,
+.conteinerEndereco {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.dadosPessoais {
+    padding-right: 32px;
+    border-right: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 720px) {
+    .dadosPessoais {
+        border-right: none;
+        padding-right: 0;
+    }
+}
+
+label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-top: 5px;
+}
+
+input,
+select {
+    padding: 11px 13px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border-subtle);
+    background-color: var(--surface-alt);
+    outline: none;
+    font-size: 14px;
+    color: var(--gray-dark);
+    transition: var(--transition-fast);
+}
+
+input:focus,
+select:focus {
+    border-color: var(--primary-medium);
+    background-color: var(--white);
+    box-shadow: var(--focus-ring);
+}
+
+.dadosPessoais p {
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--text-muted);
+}
+
+.btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+.btn button {
+    padding: 13px 38px;
+    background: linear-gradient(135deg, var(--success), var(--success-hover));
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: var(--transition-medium);
+}
+
+.btn button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(20, 168, 135, 0.3);
+}

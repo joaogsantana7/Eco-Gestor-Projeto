@@ -1,0 +1,43 @@
+:root {
+    /* Marca — azul profundo sofisticado */
+    --primary-dark: #0f4c75;
+    --primary-medium: #3282b8;
+    --primary-light: #bbe1fa;
+    --primary-darker: #081c30;
+    --primary-900: #0a2947;
+    --primary-100: #eaf3fb;
+
+    /* Cor de destaque / ação (confirmação) */
+    --success: #14a887;
+    --success-hover: #0f8a6e;
+    --success-light: #e3f7f2;
+
+    /* Neutros / superfícies */
+    --white: #ffffff;
+    --gray-light: #f4f7fb;
+    --gray-medium: #cccccc;
+    --gray-dark: #2b3242;
+    --surface: #ffffff;
+    --surface-alt: #f7f9fc;
+    --surface-sunken: #eef2f8;
+    --border-subtle: rgba(10, 41, 71, 0.09);
+    --text-muted: #6b7a90;
+
+    /* Sombras em camadas (profundidade) */
+    --shadow-default: rgba(10, 41, 71, 0.14);
+    --shadow-xs: 0 1px 2px rgba(10, 41, 71, 0.06);
+    --shadow-sm: 0 2px 8px rgba(10, 41, 71, 0.08);
+    --shadow-md: 0 10px 26px rgba(10, 41, 71, 0.12);
+    --shadow-lg: 0 22px 48px rgba(10, 41, 71, 0.18);
+    --focus-ring: 0 0 0 4px rgba(50, 130, 184, 0.18);
+
+    /* Tokens de apoio */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-pill: 100px;
+    --transition-fast: 0.18s ease;
+    --transition-medium: 0.3s cubic-bezier(.4,0,.2,1);
+    --font-heading: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    --font-body: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
